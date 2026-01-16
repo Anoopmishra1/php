@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PHP API Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        form { margin-bottom: 20px; }
+        input { padding: 8px; margin: 5px; }
+        button { padding: 8px 15px; background: #007cba; color: white; border: none; cursor: pointer; }
+        .user { padding: 10px; border: 1px solid #ddd; margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <h1>User Management System</h1>
+    
+    <form id="userForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <button type="submit">Add User</button>
+    </form>
+    
+    <div id="users"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
